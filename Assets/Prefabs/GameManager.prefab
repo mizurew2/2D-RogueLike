@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2233455733818853667
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4362927012443844083}
+  - component: {fileID: 7862219500446004843}
+  - component: {fileID: 842951137096921959}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4362927012443844083
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2233455733818853667}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7862219500446004843
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2233455733818853667}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad0f46a3ca23f47d0b8269ec61b61aec, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BoardManager
+  columns: 8
+  rows: 8
+  wallCount:
+    minimum: 5
+    maximum: 9
+  foodCount:
+    minimum: 1
+    maximum: 5
+  exit: {fileID: 7215943558641345541, guid: 038482fe0e93a425a99d6e42bf672d14, type: 3}
+  floorTiles:
+  - {fileID: 8730436335827981477, guid: e3dbba59714b54c818029b49276bb41c, type: 3}
+  - {fileID: 9164202163711096726, guid: 7d76da3863a754e04bb16aa37466cc8c, type: 3}
+  - {fileID: 5097713398139829748, guid: 721b6bf8a9472466c93c961c9c95419c, type: 3}
+  - {fileID: 8782242977614851551, guid: a9df95459cd1b42858da7465ff6110a3, type: 3}
+  - {fileID: 5278674459241080501, guid: 4ba41b754316c4a3491a21ababe1522f, type: 3}
+  - {fileID: 4101811962378245972, guid: fe9e28c016b274a679dfd1245fa7c5b2, type: 3}
+  - {fileID: 5107674709273324474, guid: 990d4ee52dc834b5ca0d7cb064a8dce2, type: 3}
+  - {fileID: 1455247588914855619, guid: b2d1207a7dfed455aa136ef579542065, type: 3}
+  wallTiles:
+  - {fileID: 8376013655986307134, guid: 46c13665fa49c4a39a3b469a8e84f61a, type: 3}
+  - {fileID: 2429087407650916086, guid: cfd20d23eec4d4359baa4bc2afaec064, type: 3}
+  - {fileID: 2243759322589305808, guid: abaca6afdef0f4eba914b6c72dafd141, type: 3}
+  - {fileID: 6950587895899986640, guid: a0eb585b6c6b0450b8e8ff587617c1b3, type: 3}
+  - {fileID: 3800881146534980749, guid: b0118e92ca98b49be8ce8b35448f902b, type: 3}
+  - {fileID: 3821596518934072547, guid: a1d9256aa51474ad39cfc0527340ff7b, type: 3}
+  - {fileID: 5218607083347563583, guid: 66a5c2c30df9b4d5985e0c4873ff14fe, type: 3}
+  - {fileID: 8761561385290667926, guid: 94a0166d841464dcdab060685e3ddb67, type: 3}
+  foodTiles:
+  - {fileID: 3357263712423727727, guid: 51274ae426edf459a86bc318bcee428e, type: 3}
+  - {fileID: 6743451949108775621, guid: f71551c4cfdc74991af69e311f30cea4, type: 3}
+  enemyTiles:
+  - {fileID: 7947302753185366358, guid: 176c834335a0347ab9b9c682c3e18bf4, type: 3}
+  - {fileID: 3938621110124232644, guid: 6e65fdf36ed8a4c09b57a300fadc2a45, type: 3}
+  outerWallTiles:
+  - {fileID: 5951271518908545057, guid: 291f0e3f6e0554cf584638e93cfda6f7, type: 3}
+  - {fileID: 2317054442536111373, guid: cc30bb739c0834a738fa7c8562a89179, type: 3}
+  - {fileID: 5610105400768387232, guid: 2dd9d88d9cd0044568ed3c97cf792f26, type: 3}
+--- !u!114 &842951137096921959
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2233455733818853667}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c3582874651a49218bc990dfe515728, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  turnDelay: 0.1
+  boardScript: {fileID: 0}
+  playerFoodPoints: 100
+  playersTurn: 1
